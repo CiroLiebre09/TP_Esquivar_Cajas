@@ -15,11 +15,17 @@ public class PlayerController : MonoBehaviour
     {
         if(Input.GetKeyDown(KeyCode.RightArrow))
         {
-            transform.Translate(1f, 0, 0);
+            if(transform.position.x < 4)
+            {
+                transform.Translate(1f, 0, 0);
+            }
         }
         if(Input.GetKeyDown(KeyCode.LeftArrow))
         {
-            transform.Translate(-1f, 0, 0);
+            if(transform.position.x > -4)
+            {
+                transform.Translate(-1f, 0, 0);
+            }
         }
     }
 }
